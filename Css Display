@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CSS Display </title>
+    <style>
+      img{
+        height: 200px;
+        weight: 200px;
+      }
+    </style>
+      
+    </style>
+  </head>
+  <body>
+    <div class="header">
+       <h1>Selamat Datang Di Website kami </h1>
+    </div>
+  
+    <div class="navigasi">
+      <h2>Daftar Link</h2>
+    <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a>
+    <a href="#">Link 4</a>
+    </div>
+    
+    <div class="main">
+      <h2>Judul Artikel </h2>
+    <img src="pw-logo.png">
+    <p>Lorem ipsum dolor sit amet,consectetur adipisicing elit.Saepe,nobis vel,Libero,Facilis fugiat accusamus,est aspernatur tenetur aliquid quis nisi.Arcitecto necessitatibus illo,ducimus,sequi unde rerum.</p>
+    
+    <p>Lorem ipsum dolor sit amet,consectetur adipisicing elit.Fuga voluptas fugiat,sed doloribus excepturi cum ratione aut laudantium cupiditate dolorum </p>
+    </div>
+    
+    <div class=copyright>
+       <p class="copyright">copyright 2026.Web programming UNPAS.</p>
+    </div>
+    
+  </body>
+</html>
